@@ -1,0 +1,6 @@
+{
+  "name": "SkillBridge AI",
+  "description": "Your Personal AI Career Companion — an AI-powered CareerOS platform for college students featuring career guidance, personalized roadmaps, skill plans, project generators, verified opportunities, resume building, and session-aware mentoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
